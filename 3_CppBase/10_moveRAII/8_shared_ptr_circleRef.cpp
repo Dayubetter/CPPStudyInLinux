@@ -39,8 +39,8 @@ void test0() {
     cout << endl;
     parentPtr->_spChild = childPtr;
     childPtr->_spParent = parentPtr;
-    cout << parentPtr.use_count() << endl;
-    cout << childPtr.use_count() << endl;
+    cout << parentPtr.use_count() << endl;  // 2
+    cout << childPtr.use_count() << endl;   // 2  没有打印析构
 }
 
 int main() {
